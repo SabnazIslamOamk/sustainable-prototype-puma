@@ -1,0 +1,28 @@
+/* Remove bottom margin for side-by-side layout */
+.ai-insights {
+  background: #eafaf1;
+  border-radius: 12px;
+  padding: 1.2rem 1.5rem;
+  margin-bottom: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.ai-insights h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.7rem;
+  font-weight: 600;
+}
+.ai-badge {
+  font-size: 0.9rem;
+  color: #2eaf7d;
+  font-weight: 500;
+}
+.ai-insights ul {
+  padding-left: 1.2rem;
+}
+.ai-insights li {
+  margin-bottom: 0.5rem;
+  color: #333;
+}

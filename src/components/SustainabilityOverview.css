@@ -1,0 +1,39 @@
+/* More gap below header */
+.overview-section {
+  margin-bottom: 2.5rem;
+}
+.overview-section h2 {
+  margin-bottom: 1.5rem;
+}
+.overview-cards {
+  display: flex;
+  gap: 2rem;
+}
+.overview-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  padding: 1.5rem 2rem;
+  flex: 1;
+  min-width: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.overview-icon {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+.overview-value {
+  font-size: 1.7rem;
+  font-weight: bold;
+  margin-bottom: 0.2rem;
+}
+.overview-title {
+  font-weight: 600;
+  margin-bottom: 0.2rem;
+}
+.overview-desc {
+  color: #555;
+  font-size: 0.95rem;
+}

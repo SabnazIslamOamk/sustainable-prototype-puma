@@ -1,0 +1,50 @@
+/* Remove bottom margin for side-by-side layout */
+.future-goals {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.2rem 1.5rem;
+  margin-bottom: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.goals-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+.goal-card {
+  margin-bottom: 0.5rem;
+}
+.goal-title {
+  font-weight: 600;
+  font-size: 1.05rem;
+}
+.goal-year {
+  color: #888;
+  font-size: 0.95rem;
+  margin-left: 0.5rem;
+}
+.goal-desc {
+  color: #555;
+  font-size: 0.97rem;
+  margin-bottom: 0.3rem;
+}
+.goal-progress-bar {
+  background: #eafaf1;
+  border-radius: 8px;
+  height: 10px;
+  width: 100%;
+  margin-bottom: 0.2rem;
+}
+.goal-progress {
+  background: #2eaf7d;
+  height: 100%;
+  border-radius: 8px;
+  transition: width 0.5s;
+}
+.goal-progress-label {
+  font-size: 0.93rem;
+  color: #333;
+}

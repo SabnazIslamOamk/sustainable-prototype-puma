@@ -1,0 +1,53 @@
+.esg-section {
+  margin-bottom: 2rem;
+}
+.esg-cards {
+  display: flex;
+  gap: 1.5rem;
+}
+.esg-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  padding: 1.2rem 1.5rem;
+  flex: 1;
+  min-width: 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+}
+.esg-trend {
+  position: absolute;
+  top: 1rem;
+  right: 1.2rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+.trend-down {
+  color: #2eaf7d;
+}
+.trend-up {
+  color: #2eaf7d;
+}
+.trend-up-red {
+  color: #e74c3c;
+}
+.esg-value {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 0.2rem;
+}
+.esg-unit {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 0.2rem;
+}
+.esg-label {
+  font-weight: 600;
+  margin-bottom: 0.2rem;
+}
+.esg-target {
+  color: #888;
+  font-size: 0.92rem;
+}
